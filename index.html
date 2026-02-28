@@ -1,0 +1,1171 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Tu_Sitio_de_Viajes</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Raleway:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #f1f4f8;
+            color: #333;
+            font-family: 'Raleway', sans-serif;
+            padding-top: 56px;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .navbar-brand {
+            font-family: 'Oswald', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+
+
+        #Destinos h1 {
+            color: #0d6efd;
+            font-weight: 800;
+        }
+
+        .icon {
+            font-size: 20px;
+            color: #fefefe;
+        }
+
+        #carousel {
+            max-height: 850px;
+            overflow: hidden;
+        }
+
+        .imgcar {
+            height: 60vh;
+            min-height: 400px;
+            object-fit: cover;
+        }
+
+
+
+
+
+        .custom-caption {
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 15px;
+            padding: 2rem;
+            bottom: 10%;
+            width: 90%;
+            max-width: 700px;
+            margin: 0 auto;
+
+        }
+
+        .card-img-container {
+            position: relative;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .badge-overlay {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 10;
+            padding: 8px 15px;
+        }
+
+        .badge-inline {
+            height: fit-content;
+            padding: 5px 12px;
+        }
+
+        .mycard {
+            /*aquí indicamos que la transformación sea lenta*/
+            transition: transform 0.3s ease;
+
+        }
+
+        .mycard:hover {
+            /*aquí indicamos hacía donde queremos que se mueva*/
+            transform: translateY(-10px);
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 576px) {
+            .custom-caption h1 {
+                font-size: 2.5rem;
+            }
+
+            .imgcar {
+                height: 50vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <!-- place navbar here -->
+        <nav class="navbar navbar-expand-lg  bg-primary navbar-dark fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-airplane-fill me-2"></i>Viajes por el mundo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#Inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="destinos.html">Destinos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a class="btn btn-warning text-dark fw-bold" href="#" data-bs-toggle="modal"
+                                data-bs-target="#exampleModal">
+                                <i class="bi bi-calendar-check-fill me-1"></i> Reservar ahora
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+    <!--Modal Reservar -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark">Reservar Vuelos</h1>
+                        <p class="text-center ">Reserva de vuelo rápido aquí.</p>
+                        <div class="mb-3">
+
+                            <input type="text" class="form-control" id="exampleInputEmail1" placeholder="First name">
+
+                        </div>
+                        <div class="mb-3">
+
+                            <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Last name">
+                        </div>
+                        <div class="mb-3">
+
+                            <input type="email" class="form-control" id="exampleInputPassword1"
+                                aria-describedby="emailHelp" placeholder="Email">
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-select" aria-label="Default select example">
+                                <option selected>Elige una ciudad</option>
+                                <option value="1">Utah - €1.600</option>
+                                <option value="2">Rio de Janeiro - €2.100</option>
+                                <option value="3">Londres - €220</option>
+                            </select>
+
+                        </div>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-credit-card-2-front fs-4 me-2"></i>
+
+                                <input type="text" class="form-control" placeholder="Tarjeta de crédito">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-telephone-plus fs-4 me-2"></i>
+                                <select class="form-select me-2" style="width: 110px;"
+                                    aria-label="Default select example">
+                                    <option value="1">+34</option>
+                                    <option value="2">+1</option>
+                                    <option value="3">+54</option>
+                                    <option value="4">+44</option>
+                                    <option value="4">+81</option>
+
+                                </select>
+                                <input type="text" class="form-control flex-grow-1" placeholder="Teléfono de contacto">
+                            </div>
+                        </div>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <button type="submit" class="btn btn-primary w-100" data-bs-dismiss="modal">Reservar</button>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta1-->
+    <div class="modal fade" id="modalTarjeta1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Beijing, China</h4>
+                            <h6 class="text-center text-muted">El Corazón Imperial de China</h6>
+                            <p class="text-center">Con más de 3.000 años de historia, Beijing es el alma de China. Desde
+                                aquí, poderosas
+                                dinastías gobernaron el mundo desde la Ciudad Prohibida. Camina sobre la Gran Muralla,
+                                explora sus antiguos hutongs y déjate sorprender por cómo los templos milenarios se
+                                entrelazan con la arquitectura más vanguardista del siglo XXI. Beijing no es solo una
+                                ciudad, es el eco de un imperio que nunca duerme.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">La Gran Muralla China</h4>
+                            <p class="text-center">Es la joya de la corona. Aunque la muralla tiene miles de kilómetros,
+                                las secciones cerca de Beijing son las mejor conservadas. Mutianyu es la favorita de los
+                                viajeros porque tiene menos gente y un divertido tobogán para bajar de la montaña.</p>
+                            <img src="img/pexels-yang-dudu-2157794-3892425.jpg" alt="Muralla China" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">La Ciudad Prohibida</h4>
+                            <p class="text-center">Este gigantesco complejo fue el palacio de los emperadores durante
+                                casi 500 años (dinastías Ming y Qing). Con casi 1.000 edificios, es el conjunto de
+                                estructuras de madera antiguas más grande del mundo. Está justo frente a la Plaza de
+                                Tiananmén.</p>
+                            <img src="img/pexels-da-na-461418424-34470893.jpg" alt="Ciudad Prohibida" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Palacio de Verano</h4>
+                            <p class="text-center">Era el refugio de la familia imperial para escapar del calor de la
+                                ciudad. Es un jardín enorme con un lago central (Lago Kunming) y templos preciosos. No
+                                te pierdas el Barco de Mármol y el Corredor Largo.</p>
+                            <img src="img/pexels-magda-ehlers-pexels-2845939.jpg" alt="El Palacio de Verano"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Templo del Cielo</h4>
+                            <p class="text-center">Es un parque donde los emperadores realizaban sacrificios para pedir
+                                buenas cosechas. Lo más icónico es el Salón de la Oración por la Buena Cosecha, una
+                                torre circular azul construida totalmente de madera sin usar un solo clavo.</p>
+                            <img src="img/pexels-zhangkaiyv-9401821.jpg" alt="El Templo del Cielo" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta 2-->
+    <div class="modal fade" id="modalTarjeta2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Cancún, México</h4>
+                            <h6 class="text-center text-muted">El Paraíso del Caribe Mexicano</h6>
+                            <p class="text-center">Descubre el azul turquesa más famoso del mundo. Cancún te ofrece
+                                desde el relax absoluto en resorts de lujo hasta la adrenalina de sus parques naturales
+                                y el misterio de las ruinas mayas frente al mar. El destino donde el sol nunca se pone y
+                                la diversión no tiene fin.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Zona Arqueológica de Chichén Itzá</h4>
+                            <p class="text-center">Aunque está a unas horas de la ciudad, es la visita obligada por
+                                excelencia. Es una de las Nuevas Siete Maravillas del Mundo y hogar de la imponente
+                                pirámide de Kukulcán. Es el lugar perfecto para entender la precisión astronómica de la
+                                civilización maya.</p>
+                            <img src="img/pexels-diego-alberto-martinez-mendoza-2151149994-31657159.jpg"
+                                alt="Zona Arqueológica de Chichén Itzá" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Isla Mujeres (Playa Norte)</h4>
+                            <p class="text-center">A solo 20 minutos en ferry desde Cancún, esta pequeña isla ofrece un
+                                ambiente mucho más relajado. Playa Norte es considerada una de las mejores del mundo por
+                                sus aguas cristalinas que parecen una piscina gigante donde el agua apenas te llega a la
+                                cintura.</p>
+                            <img src="img/pexels-paul-blessington-149060446-12740008.jpg" alt="Isla Mujeres (Playa Norte)"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Los Cenotes de la Riviera Maya</h4>
+                            <p class="text-center">Son pozos de agua dulce únicos en el mundo, formados por el colapso
+                                de techos de cuevas. Puedes visitar cenotes abiertos (que parecen lagunas) o
+                                subterráneos (dentro de cuevas con estalactitas). Son ideales para nadar, hacer snorkel
+                                o simplemente maravillarte con su mística.</p>
+                            <img src="img/pexels-mauborjjaph-12259620.jpg" alt="Los Cenotes de la Riviera Maya"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Parques Eco-Arqueológicos (Xcaret o Xel-Há)</h4>
+                            <p class="text-center">Cancún es famoso por sus parques naturales temáticos. Xcaret es ideal
+                                para conocer la cultura y tradiciones mexicanas (especialmente su show nocturno),
+                                mientras que Xel-Há es una maravilla natural perfecta para hacer snorkel ilimitado en
+                                una caleta donde el agua del mar se mezcla con ríos dulces.</p>
+                            <img src="img/pexels-pixabay-219932.jpg" alt="Parques Eco-Arqueológicos (Xcaret o Xel-Há)"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta 3-->
+    <div class="modal fade" id="modalTarjeta3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Asturias, España</h4>
+                            <h6 class="text-center text-muted">El Corazón Verde de España</h6>
+                            <p class="text-center">Donde el mar Cantábrico abraza a los Picos de Europa. Asturias es un
+                                refugio de paz donde los lagos glaciares conviven con pueblos marineros de colores y
+                                acantilados de leyenda. Respira el aire puro de sus valles, descubre el arte
+                                prerrománico único en el mundo y déjate conquistar por una gastronomía que alimenta el
+                                alma. Un destino donde el verde no es solo un color, es un estilo de vida.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Lagos de Covadonga y el Parque Nacional de Picos de
+                                Europa</h4>
+                            <p class="text-center">Es el paisaje más icónico de Asturias. Se trata de dos lagos de
+                                origen glaciar (Enol y Ercina) situados a más de 1.000 metros de altura. La subida por
+                                la carretera serpenteante ofrece vistas espectaculares, y justo debajo se encuentra la
+                                Santa Cueva de Covadonga, un lugar de culto excavado en la roca.</p>
+                            <img src="img/pexels-pablo-gomez-798356512-27821454.jpg"
+                                alt="Lagos de Covadonga y el Parque Nacional de Picos de Europa" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Costa de los Dinosaurios y Lastres</h4>
+                            <p class="text-center">La costa asturiana es famosa por sus acantilados y por los
+                                yacimientos de huellas de dinosaurio. Lastres es uno de los pueblos más bonitos de
+                                España, con sus casas blancas colgadas de la ladera de la montaña mirando al mar
+                                Cantábrico. Es el lugar perfecto para comer pescado fresco y disfrutar del ambiente
+                                marinero.</p>
+                            <img src="img/pexels-altamar-18640847.jpg" alt="Costa de los Dinosaurios y Lastres"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Oviedo y el Prerrománico Asturiano</h4>
+                            <p class="text-center">La capital de Asturias parece sacada de un cuento (no en vano Woody
+                                Allen se enamoró de ella). Lo más importante aquí es visitar Santa María del Naranco y
+                                San Miguel de Lillo, iglesias únicas en el mundo construidas en el siglo IX que son
+                                Patrimonio de la Humanidad. Su casco antiguo es limpio, elegante y lleno de esculturas.
+                            </p>
+                            <img src="img/pexels-david-vives-1474251-29569254.jpg" alt="Oviedo y el Prerrománico Asturiano"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">La Senda del Oso y el Turismo de Naturaleza</h4>
+                            <p class="text-center">Para los amantes del deporte y el aire libre, esta es una de las
+                                mejores vías verdes de España. Es un camino fácil para hacer en bicicleta o caminando
+                                que sigue el trazado de un antiguo tren minero. Se atraviesan túneles y desfiladeros, y
+                                con suerte, se pueden ver a las osas Paca y Molina en su recinto cercado.</p>
+                            <img src="img/pexels-daniel-santos-2626035-4215909.jpg"
+                                alt="La Senda del Oso y el Turismo de Naturaleza" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                       <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta 4-->
+    <div class="modal fade" id="modalTarjeta4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Cairo, Egipto</h4>
+                            <h6 class="text-center text-muted">El Umbral del Tiempo</h6>
+                            <p class="text-center">Donde el pasado faraónico se funde con el caos vibrante de una
+                                metrópolis moderna. El Cairo es la puerta de entrada a las maravillas más antiguas de la
+                                humanidad, un lugar donde el Nilo fluye bajo la sombra de las pirámides y los bazares
+                                huelen a especias milenarias. Déjate envolver por su energía inagotable, sus atardeceres
+                                dorados y la majestuosidad de un imperio que se niega a ser olvidado. Ven a descubrir el
+                                lugar donde la historia comenzó.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Las Pirámides de Giza y la Gran Esfinge</h4>
+                            <p class="text-center">Situadas en las afueras de la ciudad, son la única de las Siete
+                                Maravillas del Mundo Antiguo que sigue en pie. Contemplar la Gran Pirámide de Keops y la
+                                enigmática Esfinge es una experiencia que redefine la palabra "majestuosidad". Es el
+                                sitio arqueológico más famoso del planeta.</p>
+                            <img src="img/pexels-mosen-26708450.jpg"
+                                alt="Las Pirámides de Giza y la Gran Esfinge" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Gran Museo Egipcio (GEM)</h4>
+                            <p class="text-center">Cerca de las pirámides, este museo de vanguardia es el más grande del mundo dedicado a una sola civilización. Alberga la colección completa de los tesoros de Tutankamón, con miles de piezas que narran la historia de los faraones en un entorno arquitectónico impresionante.</p>
+                            <img src="img/pexels-hayriyenur-351892318-32986510.jpg" alt="El Gran Museo Egipcio (GEM)"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">La Ciudadela de Saladino y la Mezquita de Alabastro</h4>
+                            <p class="text-center">Ubicada en lo alto de una colina, esta fortificación medieval ofrece las mejores vistas panorámicas de El Cairo. En su interior destaca la Mezquita de Muhammad Alí, famosa por sus enormes cúpulas y sus paredes revestidas de alabastro, un símbolo del horizonte cairota.
+                            </p>
+                            <img src="img/pexels-pexels-user-2149969359-30881623.jpg" alt="La Ciudadela de Saladino y la Mezquita de Alabastro"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Barrio Copto</h4>
+                            <p class="text-center">Es la zona más antigua de la ciudad y un remanso de paz. Aquí se encuentran iglesias históricas como la Iglesia Colgante y la de San Sergio, donde se cree que la Sagrada Familia se refugió durante su huida a Egipto. Es una mezcla fascinante de historia cristiana, judía e islámica.</p>
+                            <img src="img/pexels-kerollos-atef-al-mansy-120059565-9865382.jpg"
+                                alt="El Barrio Copto" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta 5-->
+    <div class="modal fade" id="modalTarjeta5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Punta Cana, República Dominicana</h4>
+                            <h6 class="text-center text-muted">El Refugio del Sol Eterno</h6>
+                            <p class="text-center">Bienvenido al paraíso de las playas infinitas y el agua de coco. Punta Cana es el destino donde el tiempo se detiene entre cocoteros y arenas blancas que parecen harina. Sumérgete en sus arrecifes de coral, baila al ritmo del merengue bajo las estrellas y disfruta del confort absoluto en los mejores resorts del Caribe. Aquí, la única preocupación es decidir si prefieres la hamaca o el mar.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Playa Bávaro</h4>
+                            <p class="text-center">Es la playa más emblemática y ha sido declarada por la UNESCO como una de las mejores del mundo. Sus aguas son tranquilas, de un azul turquesa intenso y están protegidas por una barrera de coral, lo que la convierte en una piscina natural gigante perfecta para nadar y relajarse.</p>
+                            <img src="img/pexels-flickr-149484.jpg"
+                                alt="Playa Bávaro" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Isla Saona</h4>
+                            <p class="text-center">Ubicada dentro del Parque Nacional del Este, es la excursión favorita de los viajeros. Se llega en catamarán y ofrece un paisaje virgen de selva, palmeras inclinadas sobre el mar y piscinas naturales en medio del océano donde puedes ver estrellas de mar gigantes.</p>
+                            <img src="img/pexels-diego-168780592-10956539.jpg" alt="Isla Saona"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Hoyo Azul (Scape Park)</h4>
+                            <p class="text-center">Un cenote de agua dulce con un azul tan intenso que parece irreal. Está situado al pie de un acantilado de 65 metros y rodeado de selva tropical. Es el lugar ideal para darte un chapuzón refrescante en un entorno natural escondido y mágico.
+                            </p>
+                            <img src="img/pexels-carlos-corporan-4390969-29221707.jpg" alt="Hoyo Azul (Scape Park)"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Dolphin Island Park</h4>
+                            <p class="text-center">Ubicado en medio del mar entre la costa de Bávaro y la barrera de coral, este parque flotante permite nadar con delfines y mantarrayas en su hábitat natural. Es una experiencia educativa y emocionante para todas las edades.</p>
+                            <img src="img/pexels-followingnyc-33510135.jpg"
+                                alt="Dolphin Island Park" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--Modal Tarjeta 6-->
+    <div class="modal fade" id="modalTarjeta6" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark text-primary">¡¡¡ Viaja con nosotros !!!</h1>
+                        <p class="text-center ">Saber más sobre la ciudad y cosas de interés.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Nakuru, Kenia</h4>
+                            <h6 class="text-center text-muted">El Refugio del Sol Eterno</h6>
+                            <p class="text-center">Donde la tierra se abre para mostrar la fuerza de la naturaleza. Nakuru es un santuario de vida silvestre que te dejará sin aliento, famoso por sus lagos que se tiñen de rosa y sus rinocerontes que pastan en total libertad. Vive la emoción de un safari auténtico, explora cráteres milenarios y descubre por qué Kenia es el alma de África. Un viaje al origen de todo.</p>
+
+                        </div>
+                        <h3 class="text-center mb-3 fw-dark text-primary">¿Que se puede hacer o visitar?</h3>
+                        <h5 class="text-center text-muted">Aquí te mostramos posibles opciones</h5>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Parque Nacional del Lago Nakuru</h4>
+                            <p class="text-center">Es uno de los mejores lugares del mundo para ver rinocerontes blancos y negros en peligro de extinción. El lago es famoso por sus enormes bandadas de flamencos que cubren la superficie del agua. Además, es un sitio excelente para avistar leopardos y jirafas de Rothschild.</p>
+                            <img src="img/pexels-kelvin-kibe-3073372-27783582.jpg"
+                                alt="Parque Nacional del Lago Nakuru" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Cráter de Menengai</h4>
+                            <p class="text-center">Uno de los cráteres volcánicos más grandes del mundo. Puedes subir hasta la cima para disfrutar de unas vistas panorámicas brutales del Valle del Rift. Es un lugar cargado de leyendas locales y perfecto para hacer senderismo y fotografía de paisajes.</p>
+                            <img src="img/pexels-errezuniga-5275154.jpg" alt="Cráter de Menengai"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">El Mirador de Baboon Cliff</h4>
+                            <p class="text-center">Ubicado dentro del parque nacional, es el punto más alto para observar el lago Nakuru desde arriba. Aunque se llama "el acantilado de los babuinos" (y los verás seguro), lo mejor es la vista infinita que ofrece del ecosistema africano al atardecer.
+                            </p>
+                            <img src="img/Baboon-Cliff-View-Point_8a2f42ebdc8928f2fd5fe7166f50c9cb.jpg" alt="El Mirador de Baboon Cliff"
+                                class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+
+                        </div>
+                        <div class="mb-3">
+                            <h4 class="text-center text-capitalize">Cataratas de Makalia</h4>
+                            <p class="text-center">Situadas en el extremo sur del parque, estas cascadas son un rincón de paz ideal para un picnic durante el safari. El sonido del agua cayendo en mitad de la sabana africana es una experiencia sensorial única que rompe con el silencio del desierto.</p>
+                            <img src="img/pexels-hashim-gaad-356973125-14436969.jpg"
+                                alt="Cataratas de Makalia" class="card-img-top">
+                            <hr class="mt-3 mb-4 border-secondary">
+                        </div>
+                        <h2 class="text-center mb-3 fw-dark text-primary">¡ Esperamos que le sirva !</h2>
+                        <p class="text-center ">Gracias por viajar con nosotros.</p>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <a href="destinos.html" class="btn btn-primary w-100" >Reservar</a>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <main>
+        <!--Carousel de entrada-->
+        <section id="Inicio">
+            <div id="carousel" class="carousel carousel-ligth slide">
+                <!--Indicadores para saber en que posicion de imagen se esta-->
+                <div class="carousel-indicators ">
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <!--Carousel de imagenes-->
+                <div id="carousel" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active  ">
+                            <img src="img/pexels-hendrikcornelissen-2862070.jpg" class="d-block w-100 imgcar" alt="...">
+                            <div class="carousel-caption custom-caption">
+                                <h1 class=" fw-bold">África</h1>
+                                <p class="fs-5">Conecta con el origen de la vida. Desde el rugido de la sabana en el
+                                    Serengeti hasta la magia eterna de las Pirámides, vive una aventura que cambiará tu
+                                    forma de ver el mundo.</p>
+                                <a href="https://es.wikipedia.org/wiki/%C3%81frica"
+                                    class="btn btn-primary btn-lg mt-3">Saber más 🐘</a>
+                            </div>
+                        </div>
+                        <div class="carousel-item ">
+                            <img src="img/pexels-__checan27__-ck-3033331-7000172.jpg" class="d-block w-100 imgcar"
+                                alt="...">
+                            <div class="carousel-caption  custom-caption">
+                                <h1 class=" fw-bold">Asia</h1>
+                                <p class="fs-5">Un viaje a través del tiempo. Piérdete entre templos ancestrales, selvas
+                                    tropicales y las metrópolis más futuristas del planeta. El continente donde lo
+                                    espiritual y lo moderno conviven en armonía.</p>
+                                <a href="https://es.wikipedia.org/wiki/Asia" class="btn btn-primary btn-lg mt-3">Saber
+                                    más 🌄</a>
+                            </div>
+                        </div>
+                        <div class="carousel-item   ">
+                            <img src="img/pexels-josh-fields-2290258-3964379.jpg" class="d-block w-100 imgcar" alt="...">
+                            <div class="carousel-caption custom-caption">
+                                <h1 class=" fw-bold">Ámerica</h1>
+                                <p class="fs-5">De costa a costa, un continente de contrastes infinitos. Desde los
+                                    rascacielos de Nueva York hasta la majestuosidad de Machu Picchu, prepárate para la
+                                    aventura definitiva en el Nuevo Mundo.</p>
+                                <a href="https://es.wikipedia.org/wiki/Am%C3%A9rica"
+                                    class="btn btn-primary btn-lg mt-3">Saber más 🗽</a>
+                            </div>
+                        </div>
+                        <div class="carousel-item ">
+                            <img src="img/pexels-peter-de-vink-288978-974988.jpg" class="d-block w-100 imgcar" alt="...">
+                            <div class="carousel-caption  custom-caption">
+                                <h1 class=" fw-bold">Europa</h1>
+                                <p class="fs-5">Déjate seducir por la historia viva de Europa. Un continente donde cada
+                                    calle es un museo y cada monumento cuenta la historia de grandes artistas.</p>
+                                <a href="https://es.wikipedia.org/wiki/Europa" class="btn btn-primary btn-lg mt-3">Saber
+                                    más 🎨</a>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!--Flechas para pasar de una imagen a otra-->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!--Tarjetas Destinos-->
+        <section class="py-5 px-2">
+            <div class="container ">
+                <!--Texto de entrada-->
+                <div class="text-center">
+                    <h1>Destinos preferidos</h1>
+                    <p>Estos son los destinos más demandados por nuestros clientes.¡¡¡ Y como para no serlos... !!!</p>
+                </div>
+
+                <div class="row g-4">
+                    <!--Tarjeta 1-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/avif" class="card-img-top" alt="Beijing">
+                                <span
+                                    class="badge rounded-pill bg-warning text-dark position-absolute top-0 start-0 m-3 fw-bold">
+                                    30% OFF
+                                </span>
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">Beijing,
+                                        China</h4>
+                                    <a href="https://en.wikipedia.org/wiki/Beijing" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Ciudad</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Descubre la grandeza de la Gran Muralla y la Ciudad Prohibida. Un destino donde la
+                                    tradición milenaria se encuentra con el futuro.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star"></i>
+                                        <span class="ms-1 text-muted small">(4,0)</span>
+                                    </div>
+                                    <span class="badge rounded-pill bg-warning text-dark">Mejor oferta</span>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <del class="text-muted small d-block">€1.200</del>
+                                        <span class="h5 fw-bold text-primary mb-0">€840</span>
+                                    </div>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta1">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tarjeta 2-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/pexels-mylokaye-19943495.jpg" class="card-img-top" alt="Cancún">
+                                <span
+                                    class="badge rounded-pill bg-light text-dark position-absolute top-0 start-0 m-3 fw-bold">
+                                    ¡¡Mayor demanda!!
+                                </span>
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">Cancún,
+                                        México</h4>
+                                    <a href="https://es.wikipedia.org/wiki/Canc%C3%BAn" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Playa</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Disfruta de playas de arena blanca, aguas turquesas y el lujo que mereces. El
+                                    destino perfecto para desconectar.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i>
+                                        <span class="ms-1 text-muted small">(5,0)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="h5 fw-bold text-primary mb-0">€2.140</span>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta2">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tarjeta 3-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/pexels-cornellana-877988.jpg" class="card-img-top" alt="Asturias">
+                                <span
+                                    class="badge rounded-pill bg-success text-white position-absolute top-0 start-0 m-3 fw-bold">
+                                    ¡¡Más barato!!
+                                </span>
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">Asturias,
+                                        España</h4>
+                                    <a href="https://es.wikipedia.org/wiki/Asturias" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Montaña</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Naturaleza en estado puro, gastronomía increíble y paisajes verdes. La tranquilidad
+                                    que buscas está aquí.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-half"></i>
+                                        <span class="ms-1 text-muted small">(4,5)</span>
+                                    </div>
+                                    <span class="badge rounded-pill bg-warning text-dark">Mayor tranquilidad</span>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="h5 fw-bold text-primary mb-0">€240</span>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta3">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tarjeta 4-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/pexels-spencer-4356144.jpg" class="card-img-top" alt="Egipto">
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">El Cairo,
+                                        Egipto</h4>
+                                    <a href="https://es.wikipedia.org/wiki/El_Cairo" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Ciudad</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Explora las legendarias Pirámides de Giza y los tesoros de los faraones. Un viaje
+                                    épico a la cuna de la historia.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-half"></i>
+                                        <span class="ms-1 text-muted small">(4,5)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="h5 fw-bold text-primary mb-0">€950</span>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta4">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tarjeta 5-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/pexels-gopinath0001-33836959.jpg" class="card-img-top" alt="Punta Cana">
+                                <span
+                                    class="badge rounded-pill text-dark-emphasis bg-danger-subtle text-white position-absolute top-0 start-0 m-3 fw-bold">
+                                    Mejor valoración
+                                </span>
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">Punta Cana,
+                                        República Dominicana</h4>
+                                    <a href="https://es.wikipedia.org/wiki/Punta_Cana" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Playa</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Relájate en playas de arena blanca y aguas turquesas. El paraíso 'todo incluido' que
+                                    necesitas para desconectar del mundo.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i>
+                                        <span class="ms-1 text-muted small">(5,0)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="h5 fw-bold text-primary mb-0">€1.150</span>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta5">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Tarjeta 6-->
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card shadow h-100 border-0 mycard">
+                            <div class="position-relative">
+                                <img src="img/pexels-git-stephen-gitau-302905-1670732.jpg" class="card-img-top" alt="Kenia">
+                                <span
+                                    class="badge rounded-pill text-dark-emphasis bg-primary-subtle text-white position-absolute top-0 start-0 m-3 fw-bold">
+                                    ¡¡ Últimos días de oferta !!
+                                </span>
+                            </div>
+
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-3">
+                                    <h4 class="mb-0 fw-bold text-uppercase" style="font-family: 'Oswald';">Nakuru ,
+                                        Kenia</h4>
+                                    <a href="https://es.wikipedia.org/wiki/Kenia" class="text-decoration-none">
+                                        <span class="badge rounded-pill bg-primary">Sabana</span>
+                                    </a>
+                                </div>
+
+                                <p class="card-text text-center flex-grow-1">
+                                    Vive la gran migración en primera fila. Un safari inolvidable por la sabana africana
+                                    bajo atardeceres de fuego.
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                            class="bi bi-star-fill"></i>
+                                        <span class="ms-1 text-muted small">(5,0)</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <div>
+                                        <del class="text-muted small d-block">€1.800</del>
+                                        <span class="h5 fw-bold text-primary mb-0">€986</span>
+                                    </div>
+                                    <a class="btn btn-primary btn-sm  rounded-pill px-3" href="#" data-bs-toggle="modal"
+                                        data-bs-target="#modalTarjeta6">
+                                        Ver más <i class="bi bi-plus-circle me-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Testimonios-->
+        <section class="py-5 bg-white">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold display-5 text-primary">Lo que dicen nuestros clientes</h2>
+                    <p class="text-muted">Experiencias reales de viajeros felices</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/pexels-olly-774909.jpg" class="rounded-circle me-3" width="60" height="60"
+                                    alt="Maria">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">María Maldonado</h6>
+                                    <small class="text-muted">Viajó a Cancun</small>
+                                </div>
+                            </div>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="card-text italic">"Una experiencia inolvidable. La organización fue perfecta y el
+                                servicio excelente. ¡Volveré a viajar con ellos!"</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/pexels-justin-shaifer-501272-1222271.jpg" class="rounded-circle me-3"
+                                    width="60" height="60" alt="Justin">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Justin Santos</h6>
+                                    <small class="text-muted">Viajó a Japón</small>
+                                </div>
+                            </div>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="card-text">"Japón superó todas mis expectativas. Gracias a la agencia por hacer
+                                realidad mi sueño. Todo estuvo perfecto."</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <div class="card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="img/NDP-WEB-12-1-2.png" class="rounded-circle me-3" width="60" height="60"
+                                    alt="Quevedo">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Pedro Domínguez</h6>
+                                    <small class="text-muted">Viajó a Maldivas</small>
+                                </div>
+                            </div>
+                            <div class="text-warning mb-2">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="card-text">"El paraíso en la tierra. La atención al detalle y el servicio
+                                personalizado hicieron la diferencia. ¡Increíble!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!--Pie de página-->
+    <footer class="bg-dark text-white py-5">
+        <!-- place footer here -->
+        <div class="container" id="Contacto">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-airplane-fill me-2"></i>Destinos del mundo</h5>
+                    <p class="text-secondary small">Una agencia diferente que te lleva a vivir experencias que
+                        recordarás por siempre.</p>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="#Contacto" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none small">Inicio</a></li>
+                        <li><a href="destinos.html" class="text-secondary text-decoration-none small">Destinos</a></li>
+                        <li><a href="contacto.html" class="text-secondary text-decoration-none small">Contacto</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Sobre nosotros</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Contacto</h5>
+                    <ul class="list-unstyled text-secondary small">
+                        <a href="https://maps.app.goo.gl/R8LmLLhyBDBqcZDp6">
+                            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i> Pl. Arbollón, Mojácar, Almería</li>
+                        </a>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i> +34 900 123 456</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i> infoViajaconNosotros@gmail.com</li>
+                        <li class="mb-2"><i class="bi bi-clock-fill me-2"></i> Lun-Vie: 9:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="mt-5 mb-4 border-secondary">
+
+            <div class="text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 Destinos del mundo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+
+    </footer>
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

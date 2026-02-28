@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Contactanos</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Raleway:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        .buscar {
+            margin-top: 28px;
+            width: 100%;
+        }
+
+        .caja {
+            width: 60px;
+            height: 75px;
+        }
+
+        .img_gg {
+            width: 100%;
+        }
+
+        .imgcar {
+            height: 35vh;
+            min-height: 400px;
+            object-fit: cover;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <header>
+        <!-- place navbar here --><!--Barra de navegación-->
+        <nav class="navbar navbar-expand-lg  bg-primary navbar-dark fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-airplane-fill me-2"></i>Viajes por el mundo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="destinos.html">Destinos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="#contacto">Contacto</a>
+                        </li>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a class="btn btn-warning text-dark fw-bold" href="#" data-bs-toggle="modal"
+                                data-bs-target="#exampleModal">
+                                <i class="bi bi-calendar-check-fill me-1"></i> Reservar ahora
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+    <!--Modal Reservar-->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+
+                <div class="modal-body">
+                    <form>
+
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+                        <h1 class="text-center mb-3 fw-dark">Reservar Vuelos</h1>
+                        <p class="text-center ">Reserva de vuelo rápido aquí.</p>
+                        <div class="mb-3">
+
+                            <input type="text" class="form-control" id="exampleInputEmail1" placeholder="First name">
+
+                        </div>
+                        <div class="mb-3">
+
+                            <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Last name">
+                        </div>
+                        <div class="mb-3">
+
+                            <input type="email" class="form-control" id="exampleInputPassword1"
+                                aria-describedby="emailHelp" placeholder="Email">
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-select" aria-label="Default select example">
+                                <option selected>Elige una ciudad</option>
+                                <option value="1">Utah - €1.600</option>
+                                <option value="2">Rio de Janeiro - €2.100</option>
+                                <option value="3">Londres - €220</option>
+                            </select>
+
+                        </div>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <div class="mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-credit-card-2-front fs-4 me-2"></i>
+
+                                <input type="text" class="form-control" placeholder="Tarjeta de crédito">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-telephone-plus fs-4 me-2"></i>
+                                <select class="form-select me-2" style="width: 110px;"
+                                    aria-label="Default select example">
+                                    <option value="1">+34</option>
+                                    <option value="2">+1</option>
+                                    <option value="3">+54</option>
+                                    <option value="4">+44</option>
+                                    <option value="4">+81</option>
+
+                                </select>
+                                <input type="text" class="form-control flex-grow-1" placeholder="Teléfono de contacto">
+                            </div>
+                        </div>
+                        <hr class="mt-5 mb-4 border-secondary">
+                        <button type="submit" class="btn btn-primary w-100" data-bs-dismiss="modal">Reservar</button>
+                    </form>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <main>
+        <!--Texto inicial-->
+        <section class="bg-primary text-white pt-5">
+            <div class="container-fluid">
+                <div class="text-center py-5">
+                    <h1 class="display fw-bold">Contacta con nosotros</h1>
+                    <p class="fs-4">Estamos aquí para ayudarte en todo lo que necesites</p>
+                </div>
+            </div>
+        </section>
+        <!--Informacion-->
+        <section class="mt-5 bg-body-tertiary">
+           
+            <div class="container my-5 bg-body-tertiary">
+                <div class="row g-5">
+                    <div class="col-12 col-md-6 col-lg-7 ">
+                        <div class="shadow border-0 rounded-4 pt-3 pb-3 pe-3 ps-3">
+                            <h3>Envianos un mensaje</h3>
+
+                            <div class="row g-4 ">
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <p class="mb-1">Nombre completo *</p>
+                                    <div class="input-group">
+
+                                        <input type="text" class="form-control" aria-label="Username"
+                                            aria-describedby="visible-addon">
+                                        <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                            aria-label="Hidden input" aria-describedby="visible-addon">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <p class="mb-1">Email *</p>
+                                    <div class="input-group">
+
+                                        <input type="text" class="form-control" aria-label="Username"
+                                            aria-describedby="visible-addon">
+                                        <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                            aria-label="Hidden input" aria-describedby="visible-addon">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <p class="mb-1">Teléfono </p>
+                                    <div class="input-group">
+
+                                        <input type="text" class="form-control" placeholder="+34 675 894 309"
+                                            aria-label="Username" aria-describedby="visible-addon">
+                                        <input type="text" class="form-control d-none" placeholder="Hidden input"
+                                            aria-label="Hidden input" aria-describedby="visible-addon">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <p class="mb-1">Destino de interés </p>
+
+
+                                    <select class="form-select" aria-label="Default select example">
+                                        <option selected>Selecciona un destino</option>
+                                        <option value="1">Beijin, China</option>
+                                        <option value="2">Piedralaves, España</option>
+                                        <option value="3">El Cairo, Egipto</option>
+                                        <option value="4">Miami, EEUU</option>
+                                        <option value="5">Nakuru, Kenia</option>
+                                        <option value="6">Nuku'alofa, Tonga y Tuvalu</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="col-12 col-md-12 col-lg-12">
+                                    <p class="mb-1">Mensaje o consulta * </p>
+
+
+                                    <textarea type="text" class="form-control" placeholder="" aria-label="Username"
+                                        aria-describedby="visible-addon"></textarea>
+
+
+                                </div>
+                                <div class="col-12 col-md-12 col-lg-12">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" role="switch"
+                                            id="switchCheckDefault">
+                                        <label class="form-check-label" for="switchCheckDefault">Deseo recibir ofertas y
+                                            novedades por email.</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-12 col-lg-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                        <label class="form-check-label" for="checkDefault">
+                                            He leído y acepto la <span><a href="">politica de privacidad </a></span>y
+                                            los <span><a href="">terminos de condiciones</a></span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-12 col-lg-12">
+
+                                    <button type="button" class="btn btn-secondary buscar"><i
+                                            class="bi bi-send text-light"></i> Enviar mensaje</button>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-5">
+                        <div class="shadow border-0 rounded-4 pt-3 pb-3 pe-3 ps-3 mb-4">
+
+                            <h3>Información de contacto</h3>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <div
+                                    class="bg-primary text-white rounded-3 d-flex align-items-center justify-content-center me-3 caja">
+                                    <i class="bi bi-geo-alt-fill text-white fs-2"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-1">Dirección</p>
+                                    <p class="mb-0">Plaza Arbollón, 16</p>
+                                    <p class="mb-0">04638, Mojácar, Almería</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <div
+                                    class="bg-primary text-white rounded-3 d-flex align-items-center justify-content-center me-3 caja">
+                                    <i class="bi bi-telephone-fill text-white fs-2"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-1">Teléfono</p>
+                                    <p class="mb-0">+34 647 56 87 09</p>
+                                    <p class="mb-0">+34 900 34 77 21</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <div
+                                    class="bg-primary text-white rounded-3 d-flex align-items-center justify-content-center me-3 caja">
+                                    <i class="bi bi-envelope text-white fs-2"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-1">Email</p>
+                                    <p class="mb-0">infoViajaconNosotros@gmail.com</p>
+                                    <p class="mb-0">reservas.ViajaconNosotros@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <div
+                                    class="bg-primary text-white rounded-3 d-flex align-items-center justify-content-center me-3 caja">
+                                    <i class="bi bi-clock text-white fs-2"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-1">Horario</p>
+                                    <p class="mb-0">Lun-Vie: 9:00 - 20:00</p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="shadow border-0 rounded-4 pt-3 pb-3 pe-3 ps-3">
+
+                            <h3 class="text-center">Donde encontrarnos <i class="bi bi-search"></i></h3>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <img class="img_gg" src="img/Captura de pantalla 2026-02-26 120944.jpg" alt="maps">
+                            </div>
+                            <div class="d-flex align-items-center mb-4 mt-3">
+                                <h6 class="text-center">¡Visitanos! Y de paso conoce más de Almería <i
+                                        class="bi bi-sun text-warning fs-5"></i></h6>
+                            </div>
+                            <div id="carouselAlmeria" class="carousel carousel-ligth slide">
+                                <!--Indicadores para saber en que posicion de imagen se esta-->
+                                <div class="carousel-indicators ">
+                                    <button type="button" data-bs-target="#carouselAlmeria" data-bs-slide-to="0" class="active"
+                                        aria-current="true" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#carouselAlmeria" data-bs-slide-to="1"
+                                        aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#carouselAlmeria" data-bs-slide-to="2"
+                                        aria-label="Slide 3"></button>
+                                    <button type="button" data-bs-target="#carouselAlmeria" data-bs-slide-to="3"
+                                        aria-label="Slide 4"></button>
+                                </div>
+                                <!--Carousel de imagenes-->
+                                <div id="carouselAlmeria" class="carousel slide">
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active  ">
+                                            <img src="img/pexels-emilio-sanchez-hernandez-285921208-16440427.jpg"
+                                                class="d-block w-100  imgcar" alt="Almería">
+
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="img/pexels-ali-camacho-adarve-2954347-16973278.jpg"
+                                                class="d-block w-100  imgcar" alt="Almeria">
+
+                                        </div>
+                                        <div class="carousel-item   ">
+                                            <img src="img/pexels-manolo-garcia-garcia-144475621-12148352.jpg"
+                                                class="d-block w-100  imgcar" alt="Almeria">
+
+                                        </div>
+                                        <div class="carousel-item ">
+                                            <img src="img/pexels-rosa-ros-77348928-8977306.jpg"
+                                                class="d-block w-100  imgcar" alt="Almeria">
+
+                                        </div>
+
+                                    </div>
+                                    <!--Flechas para pasar de una imagen a otra-->
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselAlmeria"
+                                        data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#carouselAlmeria"
+                                        data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+
+
+
+
+
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+    <footer class="bg-dark text-white ">
+        <!-- place footer here -->
+        <div class="container" id="Contacto">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-airplane-fill me-2"></i>Destinos del mundo</h5>
+                    <p class="text-secondary small">Una agencia diferente que te lleva a vivir experencias que
+                        recordarás por siempre.</p>
+                    <div class="d-flex gap-3 fs-5">
+                        <a href="#Contacto" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#Contacto" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-secondary text-decoration-none small">Inicio</a></li>
+                        <li><a href="destinos.html" class="text-secondary text-decoration-none small">Destinos</a></li>
+                        <li><a href="#Contacto" class="text-secondary text-decoration-none small">Contacto</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none small">Sobre nosotros</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <h5 class="fw-bold mb-3">Contacto</h5>
+                    <ul class="list-unstyled text-secondary small">
+                        <a href="https://maps.app.goo.gl/R8LmLLhyBDBqcZDp6">
+                            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2"></i>Pl. Arbollón, Mojácar, Almería</li>
+                        </a>
+                        <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i> +34 900 123 456</li>
+                        <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i> infoViajaconNosotros@gmail.com</li>
+                        <li class="mb-2"><i class="bi bi-clock-fill me-2"></i> Lun-Vie: 9:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="mt-5 mb-4 border-secondary">
+
+            <div class="text-center">
+                <p class="text-secondary small mb-0">&copy; 2026 Destinos del mundo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+
+    </footer>
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
